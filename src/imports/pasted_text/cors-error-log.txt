@@ -1,0 +1,247 @@
+Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61
+(index):1 Access to fetch at 'https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me' from origin 'https://c641dc8a-3cb1-45f2-a7b4-7393c8356c70-v2-figmaiframepreview.figma.site' has been blocked by CORS policy: Request header field ngrok-skip-browser-warning is not allowed by Access-Control-Allow-Headers in preflight response.
+  GET https://nonevaporating-soon-arhythmical.ngrok-free.dev/auth/me net::ERR_FAILED
+fetchAuth @ app-wien6jh6kvuyr2sm…?t=1774285283785:60
+getMe @ app-wien6jh6kvuyr2sm…t=1774285283785:155
+initializeSession @ app-wien6jh6kvuyr2sm…t=1774285283785:310
+init @ app-wien6jh6kvuyr2sm…?t=1774285283785:74
+(anonymous) @ app-wien6jh6kvuyr2sm…?t=1774285283785:82
+TN @ code_components_prev…1fada2.min.js.br:37
+T8 @ code_components_prev…1fada2.min.js.br:37
+T7 @ code_components_prev…1fada2.min.js.br:37
+T6 @ code_components_prev…1fada2.min.js.br:37
+T4 @ code_components_prev…1fada2.min.js.br:37
+S1 @ code_components_prev…1fada2.min.js.br:37
+SQ @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:37
+(anonymous) @ code_components_prev…1fada2.min.js.br:65
+V @ code_components_prev…1fada2.min.js.br:61
+B @ code_components_prev…1fada2.min.js.br:61
+eo @ code_components_prev…1fada2.min.js.br:61

@@ -1,0 +1,74 @@
+Microservicios despertados
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 🚀 Iniciando wakeup de microservicios...
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 📡 Enviando petición a: https://patrimonio-gateway.onrender.com/health
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 ✅ Respuesta recibida: 200 true
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 📝 Respuesta de /auth/login: {ok: true, mensaje: 'Sesión iniciada', accessToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2O…zUyfQ.LHYrbsLBw8XRbrDxBv5IbkilR42jR95v37RXLmT-3h4', refreshToken: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2O…c1Mn0.J_LNtn2ShD-OPObkax2ILQ1UozmFxnVZP6_JzeoA_ek', usuario: {…}}
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 📝 Usuario recibido: {_id: '69d8622ac587a034e4f775b8', nombre: 'Administrador', apellidos: '', email: 'admin@empresa.com', roles: Array(1), …}
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 📝 Permisos del usuario: (4) [{…}, {…}, {…}, {…}]
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 📝 Roles del usuario: [{…}]
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 💾 Usuario a guardar en localStorage:
+code_components_preview_iframe-71f47242bc221991.min.js.br:107   - _id: 69d8622ac587a034e4f775b8
+code_components_preview_iframe-71f47242bc221991.min.js.br:107   - nombre: Administrador
+code_components_preview_iframe-71f47242bc221991.min.js.br:107   - email: admin@empresa.com
+code_components_preview_iframe-71f47242bc221991.min.js.br:107   - permisos: (4) [{…}, {…}, {…}, {…}]
+code_components_preview_iframe-71f47242bc221991.min.js.br:107   - roles: [{…}]
+code_components_preview_iframe-71f47242bc221991.min.js.br:107   - avisoPrivacidadAceptado: true
+code_components_preview_iframe-71f47242bc221991.min.js.br:107   - requiereCambioPassword: false
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 📦 JSON serializado (primeros 200 chars): {"_id":"69d8622ac587a034e4f775b8","nombre":"Administrador","apellidos":"","email":"admin@empresa.com","roles":[{"_id":"69d86229c587a034e4f775a0","nombre":"ADMIN","activo":true,"permisos":[{"modulo":"u
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 📦 Tamaño del JSON: 1247 caracteres
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 ✅ Verificación - JSON guardado en localStorage (primeros 200 chars): {"_id":"69d8622ac587a034e4f775b8","nombre":"Administrador","apellidos":"","email":"admin@empresa.com","roles":[{"_id":"69d86229c587a034e4f775a0","nombre":"ADMIN","activo":true,"permisos":[{"modulo":"u
+Dashboard.tsx:14  GET https://patrimonio-gateway.onrender.com/auth/ping 404 (Not Found)
+wakeUpMicroservices @ Dashboard.tsx:14
+(anonymous) @ Dashboard.tsx:382
+TO @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+T8 @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+T7 @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+T6 @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+T4 @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+S1 @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+SQ @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+(anonymous) @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+(anonymous) @ code_components_preview_iframe-71f47242bc221991.min.js.br:65
+V @ code_components_preview_iframe-71f47242bc221991.min.js.br:61
+B @ code_components_preview_iframe-71f47242bc221991.min.js.br:61
+eo @ code_components_preview_iframe-71f47242bc221991.min.js.br:61
+code_components_preview_iframe-71f47242bc221991.min.js.br:107 ✅ Microservicios despertados
+api.ts:34  GET https://patrimonio-gateway.onrender.com/bienes/stats 429 (Too Many Requests)
+request @ api.ts:34
+await in request
+getGlobalStats @ api.ts:117
+(anonymous) @ Dashboard.tsx:360
+(anonymous) @ Dashboard.tsx:379
+TO @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+T8 @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+T7 @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+T6 @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+T4 @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+S1 @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+SQ @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+(anonymous) @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+(anonymous) @ code_components_preview_iframe-71f47242bc221991.min.js.br:65
+V @ code_components_preview_iframe-71f47242bc221991.min.js.br:61
+B @ code_components_preview_iframe-71f47242bc221991.min.js.br:61
+eo @ code_components_preview_iframe-71f47242bc221991.min.js.br:61
+api.ts:34  GET https://patrimonio-gateway.onrender.com/bienes/stats 429 (Too Many Requests)
+request @ api.ts:34
+await in request
+getGlobalStats @ api.ts:117
+(anonymous) @ Dashboard.tsx:360
+onClick @ Dashboard.tsx:475
+y @ code_components_preview_iframe-71f47242bc221991.min.js.br:25
+ik @ code_components_preview_iframe-71f47242bc221991.min.js.br:25
+iz @ code_components_preview_iframe-71f47242bc221991.min.js.br:25
+i$ @ code_components_preview_iframe-71f47242bc221991.min.js.br:25
+dP @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+dM @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+dG @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+dk @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+(anonymous) @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+SR @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+iR @ code_components_preview_iframe-71f47242bc221991.min.js.br:25
+dj @ code_components_preview_iframe-71f47242bc221991.min.js.br:37
+lN @ code_components_preview_iframe-71f47242bc221991.min.js.br:25
+lO @ code_components_preview_iframe-71f47242bc221991.min.js.br:25
+lv @ code_components_preview_iframe-71f47242bc221991.min.js.br:25
